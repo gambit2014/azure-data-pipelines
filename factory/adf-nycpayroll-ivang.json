@@ -1,0 +1,15 @@
+{
+	"name": "adf-nycpayroll-ivang",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "westus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a78bf27d-e6db-4e37-a8cb-6a4966e02339",
+		"tenantId": "f958e84a-92b8-439f-a62d-4f45996b6d07"
+	}
+}
